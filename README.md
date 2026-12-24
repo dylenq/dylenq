@@ -8,13 +8,13 @@ I like the parts of software that sit near hardware and networks: Linux services
 
 ## Shipped
 
-| Project | What it is | Stack | Latest |
-| --- | --- | --- | --- |
-| [EQ for macOS](https://github.com/dylenq/macos-parametric-eq) | System-wide parametric equalizer with AutoEq import. No audio driver: it uses Core Audio process taps. [Site](https://dylenq.github.io/macos-parametric-eq/) | Rust, egui | [0.7.1](https://github.com/dylenq/macos-parametric-eq/releases/latest) |
-| [Paraband](https://github.com/dylenq/paraband) | System-wide graphic and parametric equalizer for Android (was EQ for Android), no root. | Rust core, Kotlin, Compose | [0.3.3](https://github.com/dylenq/paraband/releases/latest) |
-| [capture-stream](https://github.com/dylenq/capture-stream) | Play a console from another room: MJPEG passthrough from an HDMI capture card on a Linux server to a native Mac app, about 12 ms video delay. [Site](https://dylenq.github.io/capture-stream/) | Swift, SwiftUI, V4L2 | [0.3.0](https://github.com/dylenq/capture-stream/releases/latest) |
-| [Cafe Manager](https://github.com/dylenq/cafe-manager) | Runs a small gaming cafe on its own LAN: timed PC and console sessions, a lock agent on every PC, Samsung TV control, POS, receipts and reports. | C#, .NET 10, Blazor | [1.1.3](https://github.com/dylenq/cafe-manager/releases/latest) |
-| [JA11 EQ](https://github.com/dylenq/ja11-eq) | Mac app that programs the on-board 5-band parametric EQ of the FiiO JadeAudio JA11 USB DAC. | Swift | [1.0.0](https://github.com/dylenq/ja11-eq/releases/latest) |
+| Project | What it is | Stack | Latest | Links |
+| --- | --- | --- | --- | --- |
+| [EQ for macOS](https://dylenq.github.io/macos-parametric-eq/) | System-wide parametric equalizer with AutoEq import. No audio driver: it uses Core Audio process taps. | Rust, egui | 0.7.2 | [Website](https://dylenq.github.io/macos-parametric-eq/) · [Download](https://github.com/dylenq/macos-parametric-eq/releases/latest) · [Source](https://github.com/dylenq/macos-parametric-eq) |
+| [Paraband](https://dylenq.github.io/paraband/) | System-wide graphic and parametric equalizer for Android with AutoEq import, no root. [Join the Google Play test](https://dylenq.github.io/paraband/#test). | Rust core, Kotlin, Compose | 0.3.3 | [Website](https://dylenq.github.io/paraband/) · [Download](https://github.com/dylenq/paraband/releases/latest) · [Source](https://github.com/dylenq/paraband) |
+| [capture-stream](https://dylenq.github.io/capture-stream/) | Play a console from another room: MJPEG passthrough from an HDMI capture card on a Linux server to a native Mac app, about 12 ms video delay. | Swift, SwiftUI, V4L2 | 0.3.0 | [Website](https://dylenq.github.io/capture-stream/) · [Download](https://github.com/dylenq/capture-stream/releases/latest) · [Source](https://github.com/dylenq/capture-stream) |
+| [Cafe Manager](https://github.com/dylenq/cafe-manager) | Runs a small gaming cafe on its own LAN: timed PC and console sessions, a lock agent on every PC, Samsung TV control, POS, receipts and reports. | C#, .NET 10, Blazor | 1.1.3 | [Download](https://github.com/dylenq/cafe-manager/releases/latest) · [Source](https://github.com/dylenq/cafe-manager) |
+| [JA11 EQ](https://github.com/dylenq/ja11-eq) | Mac app that programs the on-board 5-band parametric EQ of the FiiO JadeAudio JA11 USB DAC. | Swift | 1.0.0 | [Download](https://github.com/dylenq/ja11-eq/releases/latest) · [Source](https://github.com/dylenq/ja11-eq) |
 
 ## Also
 
